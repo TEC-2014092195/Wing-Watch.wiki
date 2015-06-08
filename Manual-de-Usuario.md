@@ -11,9 +11,8 @@ La segunda pestaña corresponde al registro de usuarios. En esta parte la person
 
 Como un extra, la ventana de inicio de sesión muestra una escena en la que el usuario puede mover el mouse a través de los grupos de aves que vuelan a en la ventana, y disfrutar de cómo las aves tratan de evitarlo. 
 
---------------------------
-Imagen para el registro y login
---------------------------
+![No está](https://cloud.githubusercontent.com/assets/8398280/8046819/57ae3a48-0dfb-11e5-9000-cd7a0f13ce32.jpg)
+Imagen de inicio de sesión
 
 ### Home. 
 
