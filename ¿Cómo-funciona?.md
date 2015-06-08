@@ -11,19 +11,8 @@
 
 * **WingWatchApp - Controller `homeCtrl`** Básicamente sus funciones son llamadas por **[ngHref](https://docs.angularjs.org/api/ng/directive/ngHref)** y permite cambiar el **[$location.path](https://docs.angularjs.org/api/ng/service/$location)**. Además contiene los prototipos de aves que renderiza el Threejs y permite mostrarlo en 3D.
 
-* **WingWatchApp - Controller `editarUsuarioCtrl`** Al igual que `perfilCtrl` utiliza una función para inicializar las variables y campos necesarios, realiza dos copias de la información del usuario para que, cuando se verifiquen si en realidad se modificaron los datos o se quedaron sin modificar. La función `booleanos` transforma los datos de los checkbox de valores `true` o `false` a `1` o `0`, esto porque en la base de datos los valores booleanos se almacenan de esa manera. La función `verificarDatos` transforma el dato Telefono a entero porque los input's solo contienen string's y compara los objetos copiados para verificar modificaciones y si se han hecho ediciones en `$scope.editadoUsuario` se llama a la función del `editarperfilService.datosModificados` que actualiza los datos del usuario.
-
-* **WingWatchApp - Controller `registrarmascotaCtrl`** En su función de `inicializar` carga los datos de todos los tipos de mascota de la base y llama a la función `getRazaAnimal` que cada vez que se elige a un tipo de animal, se toman de la base de datos todas las razas de ese tipo de animal. La función `crear` almacena en la base de datos la nueva mascota.
-
-* **PetSaviorsApp - Service `loginService`** Hay una función llamada `login` que verifica que el usuario existe en la base de datos y almacena en el `sessionStorage` la variable de datos del usuario y un identificador `islogged`. La función `logout` destruye los datos del sessionStorage. Y la función `islogged` verifica que el usuario este loggeado o no.
-
-* **PetSaviorsApp - Service `masterService`** Encargada de almacenar los datos del usuario con la función `getUsuarioInfo`, a la hora de almacenar la variable `user` en el sessionStorage se hace una codificación a al formato json con la función `JSON.stringify`, para de decodificarlo se utiliza `JSON.parse`.
-
-* **PetSaviorsApp - Service `registroService`** Contiene la función `crear` que crea un usuario nuevo en la base de datos y limpia los formularios utilizados con la función [$setPristine](https://docs.angularjs.org/api/ng/type/form.FormController).
-
-* **PetSaviorsApp - Service `editarperfilService`** Utiliza su función `datosModificados` para hacer un UPDATE del usuario y actualizar las variables del sessionStorage. La función `datosIguales` solamente le informa al usuario que no ocurrió ningún cambio en los datos.
-
-* **PetSaviorsApp - Service `sessionService`** Sus funciones `set`, `get` y `destroy` están ligadas al sessionStorage para modificarlo.
+* **WingWatchApp - Controller `editarUsuarioCtrl`** Para el registro y la edición del perfil se utilizó la api **[ngImgCrop](https://github.com/alexk111/ngImgCrop)** que recorta la imagen y la almacena en formato `base64`.
+La función realiza dos copias de la información del usuario para que, cuando se verifiquen si en realidad se modificaron los datos o se quedaron sin modificar. La función `editarCuenta` realiza la comparación del `hash` con el hash original del usuario. El hash es una combinación entre el `apodo` y la `contraseña` del usuario que encripta los datos en formato MD5. Para que el usuario pueda editar su información es necesario que ingrese su contraseña para guardar los cambios, esa contraseña se concatena con el apodo original del usuario y se verifica la encriptación de esos datos.
 
 ### Funciones de PHP - OCI8
 
