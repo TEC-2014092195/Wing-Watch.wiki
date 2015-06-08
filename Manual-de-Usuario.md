@@ -14,6 +14,9 @@ Como un extra, la ventana de inicio de sesión muestra una escena en la que el u
 ![No está](https://cloud.githubusercontent.com/assets/8398280/8046819/57ae3a48-0dfb-11e5-9000-cd7a0f13ce32.jpg)
 Imagen de inicio de sesión
 
+![No está](https://cloud.githubusercontent.com/assets/8398280/8046823/5da44500-0dfb-11e5-8930-e8ed4fa85cd9.jpg)
+Imagen de registro de datos
+
 ### Home. 
 
 Esta página está dedicada a la navegación completa del sitio. Aquí el usuario puede encontrar diferentes opciones que le permiten dirigirse a otros lugares, o bien interactuar con la misma página. Es importante mencionar que si no es parte de Wing Watch, no va a poder hacer nada, y saldrá un mensaje que le pedirá que se registre o inicie sesión, y luego lo llevará al lugar correspondiente. Una vez iniciada la sesión satisfactoriamente, home estará habilitado. En la escena principal de esta página puede verse otro modelo tridimensional, esta vez con la figura de una de las aves que tiene nuestro sistema disponible. Si el modelo no es de su agrado, tiene la posibilidad de cambiarlo haciendo click en el ícono de shuffle. 
